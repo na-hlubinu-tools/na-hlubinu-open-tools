@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-001",
+    "translations": {
+      "cs": {"title": "Ukázkový záznam", "body": "Toto je pouze testovací text."},
+      "sk": {"title": "Ukážkový záznam", "body": "Toto je iba testovací text."},
+      "en": {"title": "Sample entry", "body": "This is only a test text."},
+      "uk": {"title": "Зразок запису", "body": "Це лише тестовий текст."}
+    },
+    "links": ["https://example.org/"]
+  }
+]
